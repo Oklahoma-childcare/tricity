@@ -1,0 +1,38 @@
+[
+  {
+    "id": "infants",
+    "number": "01",
+    "title": "Infants",
+    "age": "0-11 months",
+    "icon": "moon",
+    "color": "peach",
+    "description": "For the earliest days and all the little firsts. Contact the center for infant-room routines, care practices, and space availability."
+  },
+  {
+    "id": "toddlers",
+    "number": "02",
+    "title": "Toddlers",
+    "age": "12-23 months",
+    "icon": "footprints",
+    "color": "lavender",
+    "description": "A big world for curious little movers. Ask the center about toddler activities, transitions, and the everyday schedule."
+  },
+  {
+    "id": "preschool",
+    "number": "03",
+    "title": "Preschool",
+    "age": "24-48 months",
+    "icon": "shapes",
+    "color": "lime",
+    "description": "A stage full of questions and imagination. The center can tell you about its current preschool approach and activities."
+  },
+  {
+    "id": "school-age",
+    "number": "04",
+    "title": "School-age",
+    "age": "5 years and older",
+    "icon": "book",
+    "color": "butter",
+    "description": "Care for growing, independent kids. Check directly about school-year schedules, holidays, and transportation options."
+  }
+]

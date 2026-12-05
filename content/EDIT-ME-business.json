@@ -1,0 +1,23 @@
+{
+  "name": "Tri-City Child Development Center",
+  "shortName": "Tri-City",
+  "city": "Newcastle",
+  "state": "OK",
+  "zip": "73065",
+  "street": "13 N Highway 76",
+  "phoneDisplay": "405-852-2013",
+  "phoneE164": "+14058522013",
+  "licenseNumber": "K830057687",
+  "stateQualityLevel": 4,
+  "capacity": 75,
+  "acceptsSubsidy": true,
+  "yearRound": true,
+  "weekdayHours": "6:00 AM - 6:00 PM",
+  "weekendHours": "Closed",
+  "hoursCaveat": "Hours are from Oklahoma Human Services. Please call to confirm before visiting.",
+  "directorCandidate": "",
+  "emailCandidate": "",
+  "officialProviderURL": "https://ccl.dhs.ok.gov/providers/K830057687",
+  "facebookCandidate": "https://www.facebook.com/p/Tri-City-Child-Development-Center-61565199363443/",
+  "googleMapsURL": "https://www.google.com/maps/search/?api=1&query=13+N+Highway+76+Newcastle+OK+73065"
+}

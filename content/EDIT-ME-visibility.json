@@ -1,0 +1,10 @@
+{
+  "showDirector": false,
+  "showEmail": false,
+  "showFacebook": false,
+  "showQualityLevel": true,
+  "showHours": true,
+  "showCapacity": true,
+  "showSubsidy": true,
+  "showOfficialLicensingLink": true
+}
